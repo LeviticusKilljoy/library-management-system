@@ -1,25 +1,31 @@
 # Library Management System
 
-Week 3 project: requirements modeling and UI design.
+<<<<<<< HEAD
+Week 3 project: requirements modeling and Windows Forms interface design (C#, .NET 8).
+=======
 
-## Contents
+>>>>>>> d2b4e2a1f1d68b05e565198c6e52cab2e35ee1ae
 
-| Item | File |
-|---|---|
-| Use case diagram | [docs/usecase.md](docs/usecase.md) |
-| ERD | [docs/erd.md](docs/erd.md) |
-| Class diagram | [docs/class-diagram.md](docs/class-diagram.md) |
-| Sequence diagram | [docs/sequence-diagram.md](docs/sequence-diagram.md) |
-| Login screen | [design/login.html](design/login.html) |
-| Main screen | [design/main.html](design/main.html) |
-| Book search screen | [design/books.html](design/books.html) |
-| Borrow screen | [design/borrow.html](design/borrow.html) |
-| Lesson 3 exercise | [src/](src/) |
+## How to run
+1. Install Visual Studio 2022 with the **.NET desktop development** workload.
+2. Open `LibraryApp.sln` and press **F5**.
+3. Log in with `reader@lib.com` / `123456`.
 
-The `.html` screens are meant to be downloaded and opened in a browser.
+## Interfaces (`LibraryApp/`)
+| Form | File | Purpose |
+|---|---|---|
+| Log in | `LoginForm.cs` | Email and password login |
+| Home | `MainForm.cs` | Loan summary and navigation |
+| Search books (feature 1) | `BooksForm.cs` | Search by title or author |
+| Borrow a book (feature 2) | `BorrowForm.cs` | Pick a book and return date |
 
-## 1. Use case diagram
+Data is kept in memory (`Models.cs`), so nothing is saved between runs.
 
+
+
+# Diagrams
+
+## Use case diagram
 ```mermaid
 flowchart LR
   R([Reader]) --> UC1(Log in)
@@ -32,8 +38,7 @@ flowchart LR
   UC3 -.include.-> UC1
 ```
 
-## 2. ERD
-
+## ERD
 ```mermaid
 erDiagram
   READER ||--o{ LOAN : makes
@@ -58,8 +63,7 @@ erDiagram
     date return_date }
 ```
 
-## 3. Class diagram
-
+## Class diagram
 ```mermaid
 classDiagram
   class User { +int id
@@ -86,8 +90,7 @@ classDiagram
   Loan "*" --> "1" Book
 ```
 
-## 4. Sequence diagram: borrow a book
-
+## Sequence diagram: borrow a book
 ```mermaid
 sequenceDiagram
   actor R as Reader
@@ -103,12 +106,3 @@ sequenceDiagram
   S-->>UI: Loan created
   UI-->>R: Show due date
 ```
-
-## UI design
-
-- Login: [design/login.html](design/login.html)
-- Main screen: [design/main.html](design/main.html)
-- Feature 1, search books: [design/books.html](design/books.html)
-- Feature 2, borrow a book: [design/borrow.html](design/borrow.html)
-
-
