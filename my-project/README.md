@@ -1,6 +1,6 @@
 # Library Management System (Week 3)
 
-Placeholder topic: replace names/entities with your own project.
+
 
 ## Contents
 - `docs/usecase.md` – Use case diagram
