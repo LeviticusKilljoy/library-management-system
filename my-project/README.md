@@ -21,8 +21,7 @@ Week 3 project: requirements modeling and Windows Forms interface design (C#, .N
 
 Data is kept in memory (`Models.cs`), so nothing is saved between runs.
 
-## Author
-Your Name, Student ID: 00000000
+
 
 # Diagrams
 
