@@ -1,6 +1,6 @@
 # Library Management System
 
-<<<<<<< HEAD
+
 Week 3 project: requirements modeling and Windows Forms interface design (C#, .NET 8).
 =======
 
