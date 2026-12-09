@@ -111,6 +111,4 @@ sequenceDiagram
 - Feature 1, search books: [design/books.html](design/books.html)
 - Feature 2, borrow a book: [design/borrow.html](design/borrow.html)
 
-## Author
 
-Your Name, Student ID: 00000000
